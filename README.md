@@ -23,6 +23,10 @@
   <a href="https://ramterstudio.com/menupip/">Website</a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/sponsors/Joowonoil"><img src="assets/sponsor-hamster.svg" alt="Feed the hamster: sponsor the developer on GitHub Sponsors" height="74"></a>
+</p>
+
 > This is the official release, documentation, and issue-tracking repository for MenuPiP. The application is proprietary; its source code is not published here.
 
 ## Install
@@ -131,10 +135,6 @@ MenuPiP and the materials in this repository are proprietary. See [LICENSE](LICE
 ## Feedback
 
 If you have any issues or feature requests, please [open an issue](https://github.com/Joowonoil/MenuPiP/issues) or email us at [ramterstudio@gmail.com](mailto:ramterstudio@gmail.com).
-
-<p align="center">
-  <a href="https://github.com/sponsors/Joowonoil"><img src="assets/sponsor-hamster.svg" alt="Feed the hamster: sponsor the developer on GitHub Sponsors" height="74"></a>
-</p>
 
 ---
 
