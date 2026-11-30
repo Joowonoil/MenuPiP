@@ -132,6 +132,10 @@ MenuPiP and the materials in this repository are proprietary. See [LICENSE](LICE
 
 If you have any issues or feature requests, please [open an issue](https://github.com/Joowonoil/MenuPiP/issues) or email us at [ramterstudio@gmail.com](mailto:ramterstudio@gmail.com).
 
+<p align="center">
+  <a href="https://github.com/sponsors/Joowonoil"><img src="assets/sponsor-hamster.svg" alt="Feed the hamster: sponsor the developer on GitHub Sponsors" height="74"></a>
+</p>
+
 ---
 
 <p align="center">
