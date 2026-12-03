@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: MenuPiP website
+    url: https://ramterstudio.com/menupip/
+    about: Features, downloads and What's New
+  - name: License, purchase or private feedback
+    url: mailto:ramterstudio@gmail.com?subject=MenuPiP%20Feedback
+    about: Email anything that should not be posted publicly, such as license or purchase questions

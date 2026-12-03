@@ -1,0 +1,77 @@
+name: Bug report
+description: Report a reproducible problem with MenuPiP
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Do not post license keys, purchase details or screenshots of private windows.
+  - type: input
+    id: version
+    attributes:
+      label: MenuPiP version
+      description: Settings → About shows it.
+      placeholder: "For example: 2.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: build
+    attributes:
+      label: Where you got MenuPiP
+      options:
+        - Website or GitHub (DMG)
+        - Homebrew
+        - Mac App Store
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "For example: macOS 26.1"
+    validations:
+      required: true
+  - type: textarea
+    id: displays
+    attributes:
+      label: Displays
+      description: How many displays, how they are arranged, and their resolution or scaling. Multi-display problems often depend on this.
+      placeholder: "For example: MacBook built-in display, plus a 4K monitor above it at 2x"
+  - type: dropdown
+    id: style
+    attributes:
+      label: Panel style
+      options:
+        - Classic
+        - Tiles
+        - Not sure
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the smallest sequence that reproduces the problem, including which app's window you used.
+      placeholder: |
+        1. Open the MenuPiP menu
+        2. Start a PiP of ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Screenshots or a screen recording help, as long as nothing private is visible.
