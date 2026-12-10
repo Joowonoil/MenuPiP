@@ -31,6 +31,8 @@
 
 <p align="center"><img src="assets/screenshots/1-hero.webp" alt="MenuPiP 2.0: the menu pinned above a video and a terminal" width="880"></p>
 
+<p align="center"><img src="assets/screenshots/promo.jpg" alt="MenuPiP: pin any window on top, right from the menu bar" width="880"></p>
+
 ## Install
 
 ### Homebrew
